@@ -27,6 +27,7 @@
     - Deaths registered monthly in England and Wales
     - COVID-19 Vaccination Statistics in England
   - Gene expression
+    - Test `lfcShrink` behaviour when using DESeq2
     - Visualise differential expression analysis results with MA plot
     - Normalisation of bulk RNA-seq counts
     - Plot ligand-receptor expression on UMAP and t-SNE projection
